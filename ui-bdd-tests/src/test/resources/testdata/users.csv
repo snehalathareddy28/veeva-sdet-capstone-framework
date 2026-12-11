@@ -1,0 +1,3 @@
+username,password,role,execute
+Admin,admin123,Admin,Y
+InvalidUser,wrongpass,None,N
