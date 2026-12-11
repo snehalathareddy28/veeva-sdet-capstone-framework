@@ -1,25 +1,31 @@
+
 pipeline {
     agent any
+
     stages {
         stage('Build & Compile') {
             steps {
-                sh 'mvn clean test-compile'
+                bat 'mvn clean test-compile'
             }
         }
+
         stage('API CRUD & Schema Suite') {
             steps {
-                sh 'mvn test -pl api-tests'
+                bat 'mvn test -pl api-tests -am'
             }
         }
+
         stage('UI BDD Smoke Suite') {
             steps {
-                sh 'mvn test -pl ui-bdd-tests -Psmoke -Dheadless=true'
+                bat 'mvn test -pl ui-bdd-tests -am -Psmoke -Dheadless=true'
             }
         }
     }
+
     post {
         always {
-            archiveArtifacts artifacts: '**/target/cucumber-reports/**', allowEmptyArchive: true
+            archiveArtifacts artifacts: '**/target/cucumber-reports/**',
+                             allowEmptyArchive: true
         }
     }
 }
