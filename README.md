@@ -1,20 +1,18 @@
 # Veeva SDET Capstone — Multi-Module Hybrid Automation Framework
 
-An enterprise-grade **Multi-Module Maven Automation Framework** built with **Java 17, Selenium WebDriver, REST Assured, Cucumber BDD, TestNG, and Jenkins**.
+A multi-module Maven automation framework developed using **Java 17, Selenium WebDriver, REST Assured, Cucumber BDD, TestNG, and Jenkins**.
 
-It validates end-to-end **Document Management & Role-Based Approval Workflows** by combining fast REST API checks with Selenium UI verification, Jira requirement traceability (`@REQ-101`), and parallel execution.
+The framework demonstrates reusable automation infrastructure, REST API CRUD and JSON Schema contract validation, Selenium UI automation, behavior-driven testing, parallel scenario execution, and CI/CD integration.
 
----
+The current implementation includes:
 
-## Tech Stack
+- **Framework Core:** Reusable configuration, browser management, data utilities, JSON utilities, custom exceptions, and screenshot handling.
+- **API Automation:** REST API CRUD testing, Bearer token request configuration, and JSON Schema validation against a sample REST API.
+- **UI Automation:** Selenium Page Object Model implementation with positive and negative login scenarios on the OrangeHRM demo application.
+- **BDD & Test Execution:** Cucumber feature files, TestNG integration, scenario tagging, assertions, and parallel execution.
+- **CI/CD:** Jenkins pipeline for build, API test execution, and UI smoke testing.
 
-* **Core & Build:** Java 17, Maven (Multi-Module, Profiles, Surefire)
-* **UI Automation:** Selenium WebDriver 4, Page Object Model, Explicit Waits
-* **API Automation:** REST Assured 5, JSON Schema Validator, Jackson
-* **BDD & Test Runner:** Cucumber 7 (Gherkin), TestNG 7 (Parallel Execution)
-* **CI/CD & Version Control:** Jenkins (`Jenkinsfile`), Git & GitHub
-
----
+The project follows enterprise-oriented automation engineering practices and demonstrates concepts relevant to Veeva and life-sciences quality engineering.
 
 ## Project Architecture
 
